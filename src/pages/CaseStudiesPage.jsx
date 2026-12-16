@@ -158,11 +158,11 @@ export default function CaseStudiesPage({ onBookCall, onRequestAudit }) {
                   role="tab"
                   aria-selected={isActive}
                   onClick={() => setActiveIndustry(tab.id)}
-                  className={`rounded-full px-4 py-2 text-xs font-semibold transition-colors cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#5D54E8] sm:text-sm ${
-                    isActive
-                      ? 'bg-[#5D54E8] text-white shadow-xs'
-                      : 'border border-[#E6E4FA] bg-[#FCFCFF] text-[#4E516B] hover:border-[#5D54E8]/40 hover:text-[#111226]'
-                  }`}
+
+                  className={`rounded-full px-4 py-2 text-xs font-semibold transition-colors cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#5D54E8] sm:text-sm ${isActive
+                    ? 'bg-[#5D54E8] text-white shadow-xs'
+                    : 'border border-[#E6E4FA] bg-[#FCFCFF] text-[#4E516B] hover:border-[#5D54E8]/40 hover:text-[#111226]'
+                    }`}
                 >
                   {tab.label}
                 </button>

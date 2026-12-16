@@ -66,7 +66,7 @@ export default function ContactModal({ open, initialTopic = '', onClose }) {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.97, y: 12 }}
             transition={{ duration: 0.2, ease: 'easeOut' }}
-            className="relative z-10 w-full max-w-md rounded-3xl border border-[#E6E4FA] bg-white p-6 sm:p-8 shadow-[0_24px_60px_rgba(17,18,38,0.16)]"
+            className="relative z-10 max-h-[90vh] w-full max-w-md overflow-y-auto rounded-3xl border border-[#E6E4FA] bg-white p-5 sm:p-8 shadow-[0_24px_60px_rgba(17,18,38,0.16)]"
           >
             <div className="flex items-start justify-between gap-4">
               <div>

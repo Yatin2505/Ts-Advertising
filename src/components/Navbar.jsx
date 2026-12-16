@@ -40,7 +40,7 @@ export default function Navbar({ activePage = 'home', onNavigate, onBookCall }) 
     >
       <nav
         aria-label="Primary"
-        className="mx-auto flex h-18 max-w-6xl items-center justify-between px-5 sm:px-8"
+        className="mx-auto flex h-16 sm:h-18 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8"
       >
         <a
           href="#home"
@@ -115,9 +115,9 @@ export default function Navbar({ activePage = 'home', onNavigate, onBookCall }) 
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.22, ease: 'easeOut' }}
-            className="md:hidden overflow-hidden border-b border-[#E6E4FA] bg-white"
+            className="md:hidden overflow-y-auto max-h-[calc(100vh-4rem)] border-b border-[#E6E4FA] bg-white"
           >
-            <div className="mx-auto max-w-6xl px-5 sm:px-8 py-5 space-y-4">
+            <div className="mx-auto max-w-6xl px-4 sm:px-6 py-5 space-y-4">
               <ul className="space-y-1.5">
                 {NAV_LINKS.map((item) => (
                   <li key={item.label}>

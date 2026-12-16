@@ -2,13 +2,12 @@ import horizontalLogo from '../assets/ts-logo-horizontal.png';
 
 /**
  * Displays the official TS-Advertising horizontal logo lockup
- * without modifying the original artwork, framing out only the outer white padding.
+ * without modifying the original artwork, scaling cleanly from mobile to desktop.
  */
 export default function BrandLogo({ className = '' }) {
   return (
     <span
-      className={`inline-flex items-center overflow-hidden rounded-md bg-white ${className}`}
-      style={{ width: '190px', height: '42px' }}
+      className={`inline-flex h-[34px] w-[152px] sm:h-[42px] sm:w-[190px] items-center overflow-hidden rounded-md bg-white ${className}`}
     >
       <img
         src={horizontalLogo}

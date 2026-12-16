@@ -54,10 +54,10 @@ export default function HeroSection({ onRequestAudit }) {
   return (
     <section
       id="home"
-      className="scroll-mt-20 relative overflow-hidden pt-10 pb-16 sm:pt-14 sm:pb-20 lg:pt-18 lg:pb-24"
+      className="scroll-mt-20 relative overflow-hidden pt-8 pb-12 sm:pt-14 sm:pb-20 lg:pt-18 lg:pb-24"
     >
-      <div className="mx-auto max-w-6xl px-5 sm:px-8">
-        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-14">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
           {/* Left column: Simple, clear copy & CTAs */}
           <motion.div
             initial={{ opacity: 0, y: 18 }}
@@ -70,7 +70,7 @@ export default function HeroSection({ onRequestAudit }) {
               Digital Marketing &amp; Growth Partner for Indian Brands
             </div>
 
-            <h1 className="mt-6 text-4xl font-bold tracking-tight text-[#111226] sm:text-5xl lg:text-[3.25rem] lg:leading-[1.12]">
+            <h1 className="mt-5 text-3xl font-bold tracking-tight text-[#111226] sm:text-5xl lg:text-[3.25rem] lg:leading-[1.12]">
               Get More Genuine Customers From{' '}
               <span className="text-[#5D54E8]">Ads &amp; Google Search.</span>
             </h1>
@@ -115,7 +115,7 @@ export default function HeroSection({ onRequestAudit }) {
             className="lg:col-span-6"
           >
             <div className="relative mx-auto max-w-lg lg:max-w-none">
-              <div className="relative overflow-hidden rounded-3xl border border-[#E6E4FA] bg-white p-6 sm:p-7 shadow-[0_20px_50px_rgba(17,18,38,0.06)]">
+              <div className="relative overflow-hidden rounded-3xl border border-[#E6E4FA] bg-white p-4 sm:p-7 shadow-[0_20px_50px_rgba(17,18,38,0.06)]">
                 {/* Header */}
                 <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#F1EFFD] pb-4">
                   <div className="flex items-center gap-2.5">
@@ -154,11 +154,10 @@ export default function HeroSection({ onRequestAudit }) {
                         aria-selected={isActive}
                         aria-controls="hero-tabpanel"
                         onClick={() => setActiveChannel(key)}
-                        className={`rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#5D54E8] ${
-                          isActive
-                            ? 'bg-[#5D54E8] text-white shadow-xs'
-                            : 'bg-[#F4F3FE] text-[#4E516B] hover:bg-[#E6E4FA]/70 hover:text-[#111226]'
-                        }`}
+                        className={`rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#5D54E8] ${isActive
+                          ? 'bg-[#5D54E8] text-white shadow-xs'
+                          : 'bg-[#F4F3FE] text-[#4E516B] hover:bg-[#E6E4FA]/70 hover:text-[#111226]'
+                          }`}
                       >
                         {item.label}
                       </button>

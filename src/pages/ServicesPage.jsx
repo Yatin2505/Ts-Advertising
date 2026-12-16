@@ -234,11 +234,10 @@ export default function ServicesPage({ onBookCall, onRequestAudit }) {
                   role="tab"
                   aria-selected={isActive}
                   onClick={() => setActiveCategory(cat.id)}
-                  className={`rounded-full px-4 py-2 text-xs font-semibold transition-colors cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#5D54E8] sm:text-sm ${
-                    isActive
-                      ? 'bg-[#5D54E8] text-white shadow-xs'
-                      : 'border border-[#E6E4FA] bg-[#FCFCFF] text-[#4E516B] hover:border-[#5D54E8]/40 hover:text-[#111226]'
-                  }`}
+                  className={`rounded-full px-4 py-2 text-xs font-semibold transition-colors cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#5D54E8] sm:text-sm ${isActive
+                    ? 'bg-[#5D54E8] text-white shadow-xs'
+                    : 'border border-[#E6E4FA] bg-[#FCFCFF] text-[#4E516B] hover:border-[#5D54E8]/40 hover:text-[#111226]'
+                    }`}
                 >
                   {cat.label}
                 </button>
@@ -468,9 +467,8 @@ export default function ServicesPage({ onBookCall, onRequestAudit }) {
                       >
                         <span>{item.q}</span>
                         <ChevronDown
-                          className={`h-4 w-4 shrink-0 text-[#5D54E8] transition-transform duration-200 ${
-                            isOpen ? 'rotate-180' : ''
-                          }`}
+                          className={`h-4 w-4 shrink-0 text-[#5D54E8] transition-transform duration-200 ${isOpen ? 'rotate-180' : ''
+                            }`}
                           aria-hidden="true"
                         />
                       </button>
